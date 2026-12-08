@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/mdsinghrathore/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/mdsinghrathore/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/mdsinghrathore/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0542-01-matrix](https://github.com/mdsinghrathore/LeetCode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/mdsinghrathore/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/mdsinghrathore/LeetCode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/mdsinghrathore/LeetCode/tree/master/0739-daily-temperatures) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/mdsinghrathore/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/mdsinghrathore/LeetCode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mdsinghrathore/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/mdsinghrathore/LeetCode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/mdsinghrathore/LeetCode/tree/master/0994-rotting-oranges) |
 ## Binary Search
 |  |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/mdsinghrathore/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/mdsinghrathore/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/mdsinghrathore/LeetCode/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/mdsinghrathore/LeetCode/tree/master/0542-01-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/mdsinghrathore/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/mdsinghrathore/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/mdsinghrathore/LeetCode/tree/master/0404-sum-of-left-leaves) |
+| [0542-01-matrix](https://github.com/mdsinghrathore/LeetCode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/mdsinghrathore/LeetCode/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/mdsinghrathore/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mdsinghrathore/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
